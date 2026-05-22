@@ -1,16 +1,49 @@
-# React + Vite
+# Web3 Oracle Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A decentralized application (dApp) frontend built with React and Vite. This project interacts with various smart contracts to provide real-time data feeds and manage decentralized services. 
 
-Currently, two official plugins are available:
+## 🌟 Core Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 💰 Price Oracle
+The **Price Feed** module interfaces with the on-chain `PriceOracle` smart contract (`PriceOracle.sol`). It fetches, listens to, and displays real-time asset price data securely verified on the blockchain.
 
-## React Compiler
+### 🌤️ Weather Oracle
+The **Weather Oracle** module reads and listens to weather data that has been reported on-chain. It serves as a decentralized weather dashboard, which can be useful for decentralized insurance or agricultural smart contracts that rely on verified weather events.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ➕ Additional Modules
+- **Medical Appointments:** Decentralized booking and management of medical appointments via smart contracts.
+- **Pet Adoption:** A decentralized directory and adoption tracking system for pets.
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js (v16+ recommended)
+- Git
+- Web3 Wallet extension (e.g., MetaMask)
+
+### Installation
+
+1. Navigate to the project directory:
+   ```bash
+   cd eventlistner
+   ```
+
+2. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+### Configuration
+Make sure your smart contract ABIs and network addresses are properly configured. You can update your contract details inside `src/config.js`. *(Note: This file is ignored by Git to keep deployment configurations safe!)*
+
+### Running Locally
+To start the Vite development server:
+```bash
+npm run dev
+```
+Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
+
+## 🛠️ Technologies Used
+- **Frontend:** React, Vite
+- **Web3:** ethers.js / web3.js (Contract interactions & Event listening)
+- **Smart Contracts:** Solidity
