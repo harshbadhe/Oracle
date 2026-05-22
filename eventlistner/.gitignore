@@ -7,6 +7,12 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+
+src/*config.js
+src/config.js
+config.js
+
+
 node_modules
 dist
 dist-ssr
